@@ -30,9 +30,7 @@ Diesen Text einfügen:
 font:
   
     # gfonts://family[@weight]
-  - file: "gfonts://Roboto"
-    id: roboto_20
-    size: 20
+ 
 
 
 
