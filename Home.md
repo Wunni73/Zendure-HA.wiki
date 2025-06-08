@@ -21,7 +21,7 @@ Wenn man ihn im Home Assistant einrichten will oder fein Tuning.
 Add-ons - ESPHome Device Builder  Instalieren 
 ESPHome Builder öffnen und  +New Device
 es taucht euer ESP auf.
-> EDIT <
+- > EDIT <
 
 Diesen Text einfügen:
 
