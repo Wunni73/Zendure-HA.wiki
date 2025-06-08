@@ -41,32 +41,24 @@ esphome:
 api:
   encryption:
     key: m4H7fTL/XQ+SkW2IWl22DBKvrqr6eOM21DjAmdWUdjs=
-
 wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
-
-# Example configuration entry OLED
-i2c:
+i2c:  # Example configuration entry OLED
   sda: GPIO5
   scl: GPIO6
   scan: false
-
-# Various ways to configure fonts
-font:
-  
+font: # Various ways to configure fonts
     # gfonts://family[@weight]
   - file: "gfonts://Roboto"
     id: roboto_20
     size: 20
-
   - file:
       type: gfonts
       family: Roboto
       weight: 900
     id: roboto_16
     size: 16
-
   - file: "gfonts://Material+Symbols+Outlined"
     id: icons_40
     size: 40
@@ -82,7 +74,6 @@ font:
       - GF_Latin_Core
       - GF_Greek_Core
       - GF_Cyrillic_Core
-
   - file: "https://github.com/IdreesInc/Monocraft/releases/download/v3.0/Monocraft.ttf"
     id: web_font
     size: 20
@@ -91,7 +82,6 @@ font:
       type: web
     id: web_font2
     size: 24
-
 display:  # Display Config 
   - platform: ssd1306_i2c
     model: "SSD1306 72x40"
@@ -99,7 +89,6 @@ display:  # Display Config
     address: 0x3C
     lambda: |-
       it.print(0, 0, id(icons_40), "\U0000e1a3\U0000e1aa");
-
 status_led: # LED Config false > ON true > Off
   pin:
     number: GPIO8
