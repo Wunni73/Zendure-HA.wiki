@@ -29,70 +29,7 @@ Diesen Text einfügen:
 
 Code:
   
-    ```substitutions:
-  name: esp32-bluetooth-proxy-4ce3fc
-  friendly_name: Bluetooth Proxy Dachboden
-packages:
-  esphome.bluetooth-proxy: github://esphome/bluetooth-proxies/esp32-generic/esp32-generic-c3.yaml@main
-esphome:
-  name: ${name}
-  name_add_mac_suffix: false
-  friendly_name: ${friendly_name}
-api:
-  encryption:
-    key: m4H7fTL/XQ+SkW2IWl22DBKvrqr6eOM21DjAmdWUdjs=
-wifi:
-  ssid: !secret wifi_ssid
-  password: !secret wifi_password
-i2c:  # Example configuration entry OLED
-  sda: GPIO5
-  scl: GPIO6
-  scan: false
-font: # Various ways to configure fonts
-    # gfonts://family[@weight]
-  - file: "gfonts://Roboto"
-    id: roboto_20
-    size: 20
-  - file:
-      type: gfonts
-      family: Roboto
-      weight: 900
-    id: roboto_16
-    size: 16
-  - file: "gfonts://Material+Symbols+Outlined"
-    id: icons_40
-    size: 40
-    glyphs: 
-      - "\U0000e1aa" # mid-bluetooth
-      - "\U0000e1a3" # Battery
-  - file:
-      type: gfonts
-      family: Roboto
-    id: roboto_european_core
-    size: 16
-    glyphsets:
-      - GF_Latin_Core
-      - GF_Greek_Core
-      - GF_Cyrillic_Core
-  - file: "https://github.com/IdreesInc/Monocraft/releases/download/v3.0/Monocraft.ttf"
-    id: web_font
-    size: 20
-  - file:
-      url: "https://github.com/IdreesInc/Monocraft/releases/download/v3.0/Monocraft.ttf"
-      type: web
-    id: web_font2
-    size: 24
-display:  # Display Config 
-  - platform: ssd1306_i2c
-    model: "SSD1306 72x40"
-    reset_pin: GPIO0
-    address: 0x3C
-    lambda: |-
-      it.print(0, 0, id(icons_40), "\U0000e1a3\U0000e1aa");
-status_led: # LED Config false > ON true > Off
-  pin:
-    number: GPIO8
-    inverted: false```
+    ```substitutions:  name: esp32-bluetooth-proxy-4ce3fc  friendly_name: Bluetooth Proxy Dachboden packages:  esphome.bluetooth proxy: github://esphome/bluetooth-proxies/esp32-generic/esp32-generic-c3.yaml@main esphome:  name: ${name}  name_add_mac_suffix: false  friendly_name: ${friendly_name} api:  encryption:    key: m4H7fTL/XQ+SkW2IWl22DBKvrqr6eOM21DjAmdWUdjs=wifi:  ssid: !secret wifi_ssid  password: !secret wifi_password i2c:  # Example configuration entry OLED  sda: GPIO5  scl: GPIO6  scan: false font: # Various ways to configure fonts    # gfonts://family[@weight]  - file: "gfonts://Roboto"    id: roboto_20    size: 20  - file:      type: gfonts      family: Roboto      weight: 900    id: roboto_16    size: 16  - file: "gfonts://Material+Symbols+Outlined"    id: icons_40    size: 40    glyphs:       - "\U0000e1aa" # mid-bluetooth      - "\U0000e1a3" # Battery  - file:      type: gfonts      family: Roboto    id: roboto_european_core    size: 16    glyphsets:      - GF_Latin_Core      - GF_Greek_Core      - GF_Cyrillic_Core  - file: "https://github.com/IdreesInc/Monocraft/releases/download/v3.0/Monocraft.ttf"    id: web_font    size: 20  - file:      url: "https://github.com/IdreesInc/Monocraft/releases/download/v3.0/Monocraft.ttf"      type: web    id: web_font2    size: 24 display:  # Display Config   - platform: ssd1306_i2c    model: "SSD1306 72x40"    reset_pin: GPIO0    address: 0x3C    lambda: |-      it.print(0, 0, id(icons_40), "\U0000e1a3\U0000e1aa");status_led: # LED Config false > ON true > Off  pin:    number: GPIO8    inverted: false```
  
 
 
